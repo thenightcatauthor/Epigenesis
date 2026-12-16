@@ -36,10 +36,9 @@ The story is currently being serialized online and prepared for ebook publicatio
 
 The work is publicly published under the same pen name at:
 
-- RoyalRoad: https://www.royalroad.com/fiction/143441/epigenesis
+- RoyalRoad: https://www.royalroad.com/fiction/211294/epigenesis
 
-- ScribbleHub:
-https://www.scribblehub.com/series/2036708/epigenesis/
+- ScribbleHub: https://www.scribblehub.com/series/2036708/epigenesis/
 
 ---
 
